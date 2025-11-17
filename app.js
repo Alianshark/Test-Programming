@@ -20,7 +20,7 @@ const questions = [
     },
     {
         question: "Оберіть хибне твердження.",
-        answer: [
+        answers: [
             {text: "JS може міняти стилі елементів", correct: false},
             {text: "JS може змінювати сторінку", correct: false},
             {text: "JS може реагувати на події", correct: false},
@@ -29,7 +29,7 @@ const questions = [
     },
     {
         question: "В якому році з'явилась JavaScript?",
-        answer: [
+        answers: [
             {text: "2005", correct: false},
             {text: "2015", correct: false},
             {text: "1985", correct: false},
