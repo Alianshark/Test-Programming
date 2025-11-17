@@ -26,7 +26,17 @@ const questions = [
             {text: "JS може реагувати на події", correct: false},
             {text: "JS не може додавати й видаляти теги ", correct: true}
         ]
-    }
+    },
+    {
+        question: "В якому році з'явилась JavaScript?",
+        answer: [
+            {text: "2005", correct: false},
+            {text: "2015", correct: false},
+            {text: "1985", correct: false},
+            {text: "1995", correct: true}
+        ]
+    },
+
     
 ];
 
