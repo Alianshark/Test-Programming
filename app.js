@@ -1,6 +1,13 @@
 // 1. Масив питань
 const questions = [
     {
+        question: 'JavaScript is the same as Java.',
+        answers: [
+            {text: "true", correct: false},
+            {text: "false", correct: true},
+        ]
+    },
+    {
         question: "Як додати JavaScript до вебсторінки?",
         answers: [
             { text: "<link>", correct: false },
@@ -41,7 +48,7 @@ const questions = [
         answers: [
             {text: "<script name='xxx.js'> ", correct: false},
             {text: "<script src='xxx.js'> ", correct: true},
-            {text: "<script ihrf='xxx.js' ", correct: false}
+            {text: "<script ihrf='xxx.js' ", correct: false},
             
         ]
     },  
@@ -50,7 +57,7 @@ const questions = [
         question: "The external JavaScript file must contain the <script> tag.",
         answers: [
             {text: "true ", correct: false},
-            {text: "false", correct: true}
+            {text: "false", correct: true},
         ]
     },  
     {
@@ -60,7 +67,7 @@ const questions = [
             {text: "alert('Hello World'); ", correct: true},
             {text: "msgBox('Hello World');", correct: false},
             {text: "msg('Hello World');", correct: false},
-            {text: "msgAlert('Hello World');", correct: false}
+            {text: "msgAlert('Hello World');", correct: false},
         ]
     },
     {
@@ -70,7 +77,7 @@ const questions = [
             {text: "function = myFunction ()", correct: false},
             {text: "function : myFunction ()", correct: false},
             {text: "function function myFunction ()", correct: false},
-            {text: "myFunction ()", correct: false}
+            {text: "myFunction ()", correct: false},
         ]
     },
     {
@@ -80,7 +87,7 @@ const questions = [
             {text: "function = myFunction ()", correct: false},
             {text: "function : myFunction ()", correct: false},
             {text: "function function myFunction ()", correct: false},
-            {text: "myFunction ()", correct: true}
+            {text: "myFunction ()", correct: true},
         ]
     },
     {
@@ -89,7 +96,7 @@ const questions = [
             {text: "if i = 5 then", correct: false},
             {text: "if (i == 5) ", correct: true},
             {text: "if i==5 then", correct: false},
-            {text: "if i = 5", correct: false}
+            {text: "if i = 5", correct: false},
         ]
     },
     {
@@ -98,7 +105,7 @@ const questions = [
             {text: "if (i <> 5)", correct: false},
             {text: "if (i != 5)", correct: true},
             {text: "if i <> 5", correct: false},
-            {text: "if i =! 5 then", correct: false}
+            {text: "if i =! 5 then", correct: false},
         ]
     },
     {
@@ -107,7 +114,7 @@ const questions = [
             {text: "// This is comment", correct: true},
             {text: "'This is comment", correct: false},
             {text: "<!--This is comment-->", correct: false},
-            {text: "**This is comment**", correct: false}
+            {text: "**This is comment**", correct: false},
         ]
     },
     {
@@ -116,7 +123,7 @@ const questions = [
             {text: "// This comment has more than one line // ", correct: false},
             {text: "/* This comment has more than one line */", correct: true},
             {text: "<!--This comment has more than one line-->", correct: false},
-            {text: "** This comment has more than one line **", correct: false}
+            {text: "** This comment has more than one line **", correct: false},
         ]
     },
     {
@@ -125,7 +132,7 @@ const questions = [
             {text: "onmouseover", correct: false},
             {text: "onclick", correct: true},
             {text: "onmouseclick", correct: false},
-            {text: "onchange", correct: false}
+            {text: "onchange", correct: false},
         ]
     },
     {
@@ -134,7 +141,7 @@ const questions = [
             {text: "v carName;", correct: false},
             {text: "variable carName;", correct: false},
             {text: "carName var", correct: false},
-            {text: "var carName", correct: true}
+            {text: "var carName", correct: true},
         ]
     },
     {
@@ -143,7 +150,7 @@ const questions = [
             {text: "+", correct: false},
             {text: "=", correct: true},
             {text: "*", correct: false},
-            {text: "x", correct: false}
+            {text: "x", correct: false},
         ]
     },
     {
@@ -152,14 +159,7 @@ const questions = [
             {text: "for (i = 0; i <= 5; i++)", correct: true},
             {text: "for (i = 0; i <= 5)", correct: false},
             {text: "for i = 1 to 5", correct: false},
-            {text: "for (i <= 5; i++)", correct: false}
-        ]
-    },
-    {
-        question: 'JavaScript is the same as Java.',
-        answers: [
-            {text: "true", correct: false},
-            {text: "false", correct: true}
+            {text: "for (i <= 5; i++)", correct: false},
         ]
     },
     {
@@ -235,7 +235,7 @@ function selectAnswer(e) {
 }
 
 // 8. Функція відображення результату
-function showScore() {
+function showScoreEND() {
     resetState();
     questionElement.innerText = `Тест завершено! Ваш результат: ${score} з ${questions.length} питань.`;
     nextButton.innerHTML = "Пройти ще раз";
@@ -256,7 +256,7 @@ function handleNextButton() {
     if (currentQuestionIndex < questions.length) {
         showQuestion();
     } else {
-        showScore();
+        showScoreEND();
     }
 }
 

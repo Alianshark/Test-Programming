@@ -14,7 +14,7 @@ body {
 }
 
 .quiz-container {
-    background-color: white;
+    background-color: rgb(51, 76, 45);
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 0 10px rgba(0,0,0,0.1);
@@ -33,7 +33,7 @@ body {
 }
 
 .next-btn {
-    background-color: #007bff;
+    background-color: #551892;
     color: white;
     border: none;
     padding: 10px 20px;
